@@ -13,16 +13,16 @@ export default function Header() {
 
           <div className="flex flex-col">
             <span className="text-lg font-bold text-white sm:text-xl md:text-2xl">
-              Science Notes
+              Science and Technology Notes
             </span>
 
             <span className="text-xs text-white/75 sm:text-sm">
-              Class 9 & 10 | Science Learning Platform
+              Class 9 & 10 | Science and Technology Learning Platform
             </span>
 
             <div className="mt-2">
               <span className="block text-xs font-medium uppercase tracking-widest text-white/60">
-                Science Educator
+                Science and Technology Educator
               </span>
 
               <span className="text-xl font-extrabold tracking-wide text-white sm:text-2xl md:text-3xl">
@@ -36,7 +36,7 @@ export default function Header() {
         <div className="flex shrink-0 items-center gap-2 rounded-full bg-white/10 px-3 py-2">
           <FlaskConical className="size-5 text-white" />
           <span className="hidden text-sm font-medium text-white sm:block">
-            Science
+            Science and Technology
           </span>
         </div>
       </div>
