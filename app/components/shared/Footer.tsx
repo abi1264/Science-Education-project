@@ -1,11 +1,10 @@
-
 import { GraduationCap, Heart } from "lucide-react";
 import { FaWhatsapp } from "react-icons/fa6";
 
 export default function Footer() {
   return (
-    <footer className="rounded-lg bg-header-background p-5">
-      <div className="flex flex-col items-center justify-between gap-5 md:flex-row">
+    <footer className="rounded-lg bg-header-background p-2 md:p-4">
+      <div className="flex flex-col items-center justify-between gap-0 md:gap-5 md:flex-row">
 
         {/* Platform Description */}
         <div className="flex items-center gap-2 text-center text-xs text-white sm:text-sm md:text-left">

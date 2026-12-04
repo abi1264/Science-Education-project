@@ -13,8 +13,8 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "BSc.CSIT Notes",
-  description: "Complete BSc.CSIT notes, study materials,lab reports, and exam resources for students.",
+  title: "Science and Technology Notes and Resources | Abishek Thapa",
+  description: "Complete Science and Technology notes, study materials, and exam resources for students.",
 };
 
 export default function RootLayout({ children }: LayoutProps<"/">) {
